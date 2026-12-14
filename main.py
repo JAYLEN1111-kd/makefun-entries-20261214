@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late: the neighbor's toddler hid my keys in the dog's bowl and demanded fruit snacks as ransom."
+LINE = "Great news: I force-pushed a cleaner main this Friday. Sorry — your commits now live only in reflog and our hearts."
 
 def main():
     os.makedirs('/output', exist_ok=True)
