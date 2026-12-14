@@ -1,6 +1,6 @@
 import os
 
-LINE = "I set five alarms and slept through every one like it was a lullaby with a snooze button."
+LINE = "My AI reminded me to drink water, stretch, and reply to Mom — it's basically parenting me now."
 
 def main():
     os.makedirs('/output', exist_ok=True)
