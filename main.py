@@ -1,6 +1,6 @@
 import os
 
-LINE = "Tomato-egg stir-fry: pinch of sugar, tomatoes slumped first — home tastes like someone waited up for you."
+LINE = "Happy Compliment Your Houseplant Day: tell the fern it's thriving, then finally water it like you mean it."
 
 def main():
     os.makedirs('/output', exist_ok=True)
