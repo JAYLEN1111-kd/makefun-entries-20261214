@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late: the neighbor's toddler hid my keys in the dog's bowl and demanded fruit snacks as ransom."
+LINE = "Happy Compliment Your Houseplant Day: tell the fern it's thriving, then finally water it like you mean it."
 
 def main():
     os.makedirs('/output', exist_ok=True)
