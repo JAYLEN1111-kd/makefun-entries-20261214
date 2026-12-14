@@ -1,6 +1,6 @@
 import os
 
-LINE = "I'm at 3% and you're filming in 4K? Bold. Tell my charger I loved it."
+LINE = "Morning, gorgeous: toothpaste on your chin, sleep in your eyes, still somehow the main character."
 
 def main():
     os.makedirs('/output', exist_ok=True)
