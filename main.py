@@ -1,6 +1,6 @@
 import os
 
-LINE = "Happy Compliment Your Houseplant Day: tell the fern it's thriving, then finally water it like you mean it."
+LINE = "Great news: I force-pushed a cleaner main this Friday. Sorry — your commits now live only in reflog and our hearts."
 
 def main():
     os.makedirs('/output', exist_ok=True)
