@@ -1,6 +1,6 @@
 import os
 
-LINE = "My AI reminded me to drink water, stretch, and reply to Mom — it's basically parenting me now."
+LINE = "I'm at 3% and you're filming in 4K? Bold. Tell my charger I loved it."
 
 def main():
     os.makedirs('/output', exist_ok=True)
