@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late — my cat sat on my keys and looked at me like moving her was the real crime."
+LINE = "Sorry I'm late — my cat sat on my keys and stared like moving her was the actual crime."
 
 def main():
     os.makedirs('/output', exist_ok=True)
