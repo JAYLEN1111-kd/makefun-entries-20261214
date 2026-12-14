@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late: the elevator stopped at every floor for one person carrying a single, extremely confident houseplant."
+LINE = "I set five alarms and slept through every one like it was a lullaby with a snooze button."
 
 def main():
     os.makedirs('/output', exist_ok=True)
