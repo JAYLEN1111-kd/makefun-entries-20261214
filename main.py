@@ -1,6 +1,6 @@
 import os
 
-LINE = "I rang at 7, 7:09 and 7:18; you snoozed me like a terms-and-conditions page, so I took the hint."
+LINE = "Sorry I'm late: the elevator stopped at every floor for one person carrying a single, extremely confident houseplant."
 
 def main():
     os.makedirs('/output', exist_ok=True)
